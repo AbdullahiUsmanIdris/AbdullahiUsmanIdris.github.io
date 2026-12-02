@@ -133,7 +133,6 @@ Service and leadership
 
 Professional Membership and Affiliations
 ======
-* American Society of Mechanical Engineers (ASME)
 * Nigerian Society of Engineers (NSE)
 * Nigerian Institution of Mechanical Engineers (NIMechE)
 * International Association of Engineers (IAENG)
