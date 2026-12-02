@@ -17,7 +17,7 @@ Non-linear solid and structural mechanics; finite element modelling under compre
 
 Education
 ======
-* **M.Sc. in Mechanical Design and Manufacturing**, Sakarya University, Sakarya, Türkiye — *Sep 2025 – Jul 2027 (Expected)*
+* **M.Sc. in Mechanical Design and Manufacturing**, Sakarya University, Sakarya, Türkiye — *Sep 2025 – Jul 2027 (Expected)* &middot; [Link](https://drive.google.com/file/d/1jmvYytem9KbufFuYulVqhd7rERBe9ZTD/view?usp=sharing)
   * CGPA: 3.5/4.0 (Top 5%) &middot; Distinction
   * Thesis: *Investigation of the Impact Resistance of Vacuum-Formed and PU Resin Foam-Reinforced 3D-Printed Chain-Fabrics*
   * Supervisor: Assoc. Prof. Dr. Muhammet Muaz Yalçın
@@ -25,10 +25,10 @@ Education
 * **Exchange Student, Mechanical Engineering (Erasmus+)**, VŠB – Technical University of Ostrava, Ostrava, Czech Republic — *Feb 2027 – May 2027 (Expected)*
   * Erasmus+ Scholar
 
-* **Turkish Language Preparation Programme**, Sakarya University TÖMER — *Oct 2024 – Aug 2025*
+* **Turkish Language Preparation Programme**, Sakarya University TÖMER — *Oct 2024 – Aug 2025* &middot; [Link](https://drive.google.com/file/d/1BCxYEibDmBGSBXBQ5iiyOHQ8fwjyzMBf/view?usp=sharing)
   * CEFR Level: C1 &middot; Completed intensive Turkish-language training to prepare for graduate study in Türkiye
 
-* **B.Eng. in Mechanical Engineering**, Abubakar Tafawa Balewa University (ATBU), Bauchi, Nigeria — *Mar 2017 – Sep 2023*
+* **B.Eng. in Mechanical Engineering**, Abubakar Tafawa Balewa University (ATBU), Bauchi, Nigeria — *Mar 2017 – Sep 2023* &middot; [Link](https://drive.google.com/file/d/1tdvZ7CLaqS7TnzIyN81R-lBuf-G1wut7/view?usp=sharing)
   * CGPA: 4.5/5.0 (Scholaro-converted: 3.7/4.0, Top 1%) &middot; First Class Honors
   * Thesis: *Development and Characterization of Doum Palm Shell–Recycled LDPE Composite for Crash Helmet Applications*
 
@@ -102,22 +102,22 @@ Teaching
 
 Selected Honors, Awards and Scholarships
 ======
-* Türkiye Bursları (YTB) Scholarship — 2024
-* Boston University College of Engineering Graduate Scholarship — 2024
-* EducationUSA Opportunity Funds Program — 2024
-* Vice-Chancellor's List — 2023
-* Best Graduating Student — Prof. Adisa Bello's Award for Best Graduating Student — 2023
-* Dean's List (2017–2022, 4 consecutive years) — 2018
-* Royal Academy of Engineering — Forging Africa's Future Mechanical Engineers (FAFME) Programme Finalist (Top team from 43 across Nigeria) — 2020
-* Chevron JV Scholarship — 2019
-* Agbami Medical & Engineering Professional Scholarship — 2018
+* Türkiye Bursları (YTB) Scholarship — 2024 &middot; [Link](https://drive.google.com/file/d/1yDAEcSk57FU0JGlI5n40IOy2_9Sl32bG/view?usp=sharing)
+* Boston University College of Engineering Graduate Scholarship — 2024 &middot; [Link](https://drive.google.com/file/d/1fMAzxF8nuRJlOYqxLG2ZBjTDsW3TjzZX/view?usp=sharing)
+* EducationUSA Opportunity Funds Program — 2024 &middot; [Link](https://drive.google.com/file/d/1zBYOKkSr8wZ_0OXVG3vx1tp49BztsJup/view?usp=sharing)
+* Vice-Chancellor's List — 2023 &middot; [Link](https://drive.google.com/file/d/1XzChPkBqHCzW3hRzOU4eUaI6xclpjMnp/view?usp=sharing)
+* Best Graduating Student — Prof. Adisa Bello's Award for Best Graduating Student — 2023 &middot; [Link](https://drive.google.com/file/d/1AI4RqOUufULSW8F0ASHLzo5Z6521sdm8/view?usp=sharing)
+* Dean's List (2017–2022, 4 consecutive years) — 2018 &middot; [Link](https://drive.google.com/file/d/11P6nnSIRBDSKeFe2Ir55-q3n9xLrqwxd/view?usp=drive_link)
+* Royal Academy of Engineering — Forging Africa's Future Mechanical Engineers (FAFME) Programme Finalist (Top team from 43 across Nigeria) — 2020 &middot; [Link](https://drive.google.com/file/d/12iShN-efHQu2zJYdkClLHv828eUx5wDV/view?usp=sharing)
+* Chevron JV Scholarship — 2019 &middot; [Link](https://drive.google.com/file/d/1u6Vfe80GQzNO9whdZSimDwtt4paBS2TM/view?usp=sharing)
+* Agbami Medical & Engineering Professional Scholarship — 2018 &middot; [Link](https://drive.google.com/file/d/1V53-51q8--aa5haXXsrkscxOuFEVSqZ4/view?usp=sharing)
 
 Selected Professional Development and Certifications
 ======
-* Additive Manufacturing Specialization — Arizona State University — 2024
-* Digital Manufacturing & Design Technology Specialization — University of Buffalo — 2024
-* MATLAB Programming for Engineers Specialization — Vanderbilt University — 2024
-* Python for Everybody — University of Michigan — 2024
+* Additive Manufacturing Specialization — Arizona State University — 2024 &middot; [Link](https://drive.google.com/file/d/1NB8IPbuzoIyVM269T_MGL8pBIoUJXG29/view?usp=sharing)
+* Digital Manufacturing & Design Technology Specialization — University of Buffalo — 2024 &middot; [Link](https://drive.google.com/file/d/1svTjcK00eHvIO7LDdU4ldMMc4Orw1nVj/view?usp=sharing)
+* MATLAB Programming for Engineers Specialization — Vanderbilt University — 2024 &middot; [Link](https://drive.google.com/file/d/1gXnwA_NliFHk9YaX-LmaRDMAKBWeZSwh/view?usp=sharing)
+* Python for Everybody — University of Michigan — 2024 &middot; [Link](https://drive.google.com/file/d/1rZ6UxbqwGYttSCqiwPsgc_SsBG10bbyJ/view?usp=sharing)
 
 Conferences, Seminars and Workshops
 ======
@@ -128,8 +128,8 @@ Conferences, Seminars and Workshops
 Service and leadership
 ======
 * **Mentor**, Northern Elites Scholars Forum — *Jun 2021 – Present*
-* **Founder & Technical Lead**, ATBU CAD Club — *Feb 2021 – Sep 2023*
-* **President**, NIMechE ATBU Student Branch — *Nov 2019 – Feb 2021*
+* **Founder & Technical Lead**, ATBU CAD Club — *Feb 2021 – Sep 2023* &middot; [Link](https://www.instagram.com/p/CLfDZTaDbv_/)
+* **President**, NIMechE ATBU Student Branch — *Nov 2019 – Feb 2021* &middot; [Link](https://www.instagram.com/p/B5e46LRjIGf/)
 
 Professional Membership and Affiliations
 ======
