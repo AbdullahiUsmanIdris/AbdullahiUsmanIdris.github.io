@@ -24,11 +24,22 @@ Research Interests
 * Additive manufacturing of architected materials
 * Experimental–numerical correlations and mechanical characterization
 
+My Research Lab
+======
+Photos of the MMY Structural Mechanics & Additive Manufacturing Research Lab at Sakarya University, where I fabricate and test my FDM specimens. [See the full lab write-up](/portfolio/6-am-research-lab/).
+
+<div style="display: flex; flex-wrap: wrap; gap: 0.75em; margin-bottom: 1.5em;">
+  <a href="/portfolio/6-am-research-lab/" style="flex: 1 1 45%;"><img src="/images/lab/lab-portrait.jpg" alt="Abdullahi Idris Usman in the research lab" style="width: 100%; height: 320px; object-fit: cover;"></a>
+  <a href="/portfolio/6-am-research-lab/" style="flex: 1 1 45%;"><img src="/images/lab/lab-printer-bench.jpg" alt="Lab workbench with Anycubic, Snapmaker, and Bambu Lab printers" style="width: 100%; height: 320px; object-fit: cover;"></a>
+  <a href="/portfolio/6-am-research-lab/" style="flex: 1 1 45%;"><img src="/images/lab/lab-large-format-printer-line.jpg" alt="Large-format ELEGOO FDM printer and the printer line" style="width: 100%; height: 320px; object-fit: cover;"></a>
+  <a href="/portfolio/6-am-research-lab/" style="flex: 1 1 45%;"><img src="/images/lab/lab-room.jpg" alt="The research lab room" style="width: 100%; height: 320px; object-fit: cover;"></a>
+</div>
+
 What you'll find on this site
 ======
 * **[CV](/cv/)** — full academic and professional record: education, research experience, publications, honors, and skills
 * **[Publications](/publications/)** — my journal articles and manuscripts in progress
-* **[Portfolio](/portfolio/)** — selected engineering and research projects, including TEKNOFEST competition work
+* **[Portfolio](/portfolio/)** — selected engineering and research projects, including TEKNOFEST competition work and photos of my research lab
 * **[Teaching](/teaching/)** — tutoring and teaching-assistant experience
 * **[Blog Posts](/year-archive/)** — occasional updates on my research and graduate-school journey
 
