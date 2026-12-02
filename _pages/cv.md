@@ -41,6 +41,13 @@ Research and Teaching Experience
   * Designed convex and concave lattice structure topologies as an extension to conventional lattice structures for energy-absorption applications
   * Published a review on functionally graded polymer lattice structures enabled by multi-material FDM (*Polymers*, 2026)
 
+  <div style="display: flex; flex-wrap: wrap; gap: 0.5em; margin: 0.75em 0 1em;">
+    <a href="/portfolio/6-am-research-lab/" style="flex: 1 1 45%;"><img src="/images/lab/lab-portrait.jpg" alt="Abdullahi Idris Usman in the MMY research lab" style="width: 100%; height: 240px; object-fit: cover;"></a>
+    <a href="/portfolio/6-am-research-lab/" style="flex: 1 1 45%;"><img src="/images/lab/lab-printer-bench.jpg" alt="Lab workbench with Anycubic, Snapmaker, and Bambu Lab printers" style="width: 100%; height: 240px; object-fit: cover;"></a>
+    <a href="/portfolio/6-am-research-lab/" style="flex: 1 1 45%;"><img src="/images/lab/lab-large-format-printer-line.jpg" alt="Large-format ELEGOO FDM printer and the printer line" style="width: 100%; height: 240px; object-fit: cover;"></a>
+    <a href="/portfolio/6-am-research-lab/" style="flex: 1 1 45%;"><img src="/images/lab/lab-room.jpg" alt="The MMY research lab room" style="width: 100%; height: 240px; object-fit: cover;"></a>
+  </div>
+
 * **Graduate Assistant — Department of Mechanical and Production Engineering**, Kaduna Polytechnic (National Youth Service Corps), Kaduna, Nigeria — *Nov 2023 – Oct 2024*
   * Assisted in conducting laboratory sessions and workshop training for students
   * Provided support to lecturers with course preparation, grading, and classroom activities
