@@ -1,14 +1,14 @@
 ---
-title: "TEKNOFEST Unmanned Surface Vehicle (USV) — Design & Additive Manufacturing Lead"
+title: "TEKNOFEST Unmanned Surface Vehicle (USV) — Prototyping & Manufacturing Lead"
 excerpt: "Led mechanical CAD design and FDM prototyping for ADASTRA's TEKNOFEST USV, including hull components, electronics enclosure, and wings.<br/><img src='https://img.youtube.com/vi/1cou7OcQDk4/hqdefault.jpg'>"
 collection: portfolio
 date: 2026-07-31
 order: 3
 ---
 
-**Team:** ADASTRA, Sakarya University &nbsp;|&nbsp; **Role:** Design & Additive Manufacturing Lead &nbsp;|&nbsp; **Feb 2026 – Present**
+**Team:** ADASTRA, Sakarya University &nbsp;|&nbsp; **Role:** Prototyping & Manufacturing Lead &nbsp;|&nbsp; **Feb 2026 – Aug 2026**
 
-As Design & Additive Manufacturing Lead for ADASTRA's TEKNOFEST Unmanned Surface Vehicle (USV) team, I led mechanical CAD design and FDM prototyping of two hull components, the electronics enclosure, and wings for the vehicle.
+As Prototyping & Manufacturing Lead for ADASTRA's TEKNOFEST Unmanned Surface Vehicle (USV) team, I led mechanical CAD design and FDM prototyping of two hull components, the electronics enclosure, and wings for the vehicle.
 
 * Led mechanical CAD design and FDM prototyping of 2 hull components, an electronics enclosure, and wings for the USV
 * Co-developed a successful funding proposal that secured ₺50,000 in Teknofest project funding for prototype fabrication, materials, and integration

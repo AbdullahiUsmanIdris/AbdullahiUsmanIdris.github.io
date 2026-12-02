@@ -1,14 +1,14 @@
 ---
-title: "TEKNOFEST Roboligue — Mechanical Design & Prototyping"
+title: "TEKNOFEST Robolig Finalist — Design & Additive Manufacturing Lead"
 excerpt: "Designed and fabricated 3D-printed components for a robotic car and arm as part of ADASTRA's TEKNOFEST Roboligue team.<br/><img src='https://img.youtube.com/vi/LtVXwBy1Qgw/hqdefault.jpg'>"
 collection: portfolio
 date: 2026-07-31
 order: 2
 ---
 
-**Team:** ADASTRA, Sakarya University &nbsp;|&nbsp; **Role:** Mechanical Design & Prototyping Team Member &nbsp;|&nbsp; **April 2026 – Present**
+**Team:** ADASTRA, Sakarya University &nbsp;|&nbsp; **Role:** Design & Additive Manufacturing Lead &nbsp;|&nbsp; **Apr 2026 – Sep 2026**
 
-As part of ADASTRA's TEKNOFEST Roboligue team, I designed and fabricated 3D-printed components for a robotic car and arm, translating functional requirements into manufacturable CAD models.
+As Design & Additive Manufacturing Lead for ADASTRA's TEKNOFEST Robolig team, a national finalist, I designed and fabricated 3D-printed components for a robotic car and arm, translating functional requirements into manufacturable CAD models.
 
 * Designed and fabricated 3D-printed components for a robotic car and arm, translating functional requirements into manufacturable CAD models
 * Supported integration and testing of the prototype for the national Teknofest competition submission
