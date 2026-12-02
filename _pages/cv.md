@@ -17,8 +17,8 @@ Non-linear solid and structural mechanics; finite element modelling under compre
 
 Education
 ======
-* **M.Sc. in Mechanical Design and Manufacturing**, Sakarya University, Sakarya, Türkiye — *Sep 2025 – Jul 2027 (Expected)* &middot; [Link](https://drive.google.com/file/d/1jmvYytem9KbufFuYulVqhd7rERBe9ZTD/view?usp=sharing)
-  * CGPA: 3.5/4.0 (Top 5%) &middot; Distinction
+* **M.Sc. in Mechanical Design and Manufacturing**, Sakarya University, Sakarya, Türkiye — *Sep 2025 – Jun 2027 (Expected)* &middot; [Link](https://drive.google.com/file/d/1jmvYytem9KbufFuYulVqhd7rERBe9ZTD/view?usp=sharing)
+  * CGPA: 3.5/4.0 &middot; Distinction
   * Thesis: *Investigation of the Impact Resistance of Vacuum-Formed and PU Resin Foam-Reinforced 3D-Printed Chain-Fabrics*
   * Supervisor: Assoc. Prof. Dr. Muhammet Muaz Yalçın
 
@@ -34,21 +34,21 @@ Education
 
 Research and Teaching Experience
 ======
-* **M.Sc. Researcher — Structural Mechanics & Additive Manufacturing**, Sakarya University, MMY Structural Mechanics & AM Research Lab, Sakarya, Türkiye — *Sep 2025 – Present*
+* **Graduate Research Assistant — Structural Mechanics & Additive Manufacturing**, Sakarya University, MMY Structural Mechanics & AM Research Lab, Sakarya, Türkiye — *Sep 2025 – Present*
   * Develop finite-element models in LS-DYNA to predict quasi-static and/or dynamic deformation, force–displacement response, absorbed energy, and failure-critical regions
   * Investigate the impact response of vacuum-formed and PU-resin-foam-reinforced 3D-printed chain-fabric structures for lightweight energy-absorption applications
   * Fabricate polymer specimens by FDM and conduct impact tests; validate numerical predictions against experimental force–displacement and deformation data
   * Designed convex and concave lattice structure topologies as an extension to conventional lattice structures for energy-absorption applications
-  * Reviewed and synthesized literature on functionally graded lattice structures, compiled into a review manuscript
+  * Published a review on functionally graded polymer lattice structures enabled by multi-material FDM (*Polymers*, 2026)
 
 * **Graduate Assistant — Department of Mechanical and Production Engineering**, Kaduna Polytechnic (National Youth Service Corps), Kaduna, Nigeria — *Nov 2023 – Oct 2024*
   * Assisted in conducting laboratory sessions and workshop training for students
   * Provided support to lecturers with course preparation, grading, and classroom activities
 
 * **Undergraduate Researcher — Sustainable Composite Materials**, Abubakar Tafawa Balewa University (ATBU), Bauchi, Nigeria — *Nov 2022 – Aug 2023*
-  * Led a 9-month experimental programme developing natural fiber-recycled polymer composites, testing 5 formulations and achieving 66.67 kJ/m² peak impact strength
+  * Led a 9-month experimental programme developing natural fiber-recycled polymer composites, testing 8 formulations and achieving 66.67 kJ/m² peak impact strength
 
-* **Tutor — Department of Mechanical and Production Engineering**, Abubakar Tafawa Balewa University (ATBU), Bauchi, Nigeria — *Nov 2022 – Aug 2023*
+* **Tutor — Department of Mechanical and Production Engineering**, Abubakar Tafawa Balewa University (ATBU), Bauchi, Nigeria — *Sep 2021 – Jun 2023*
   * Taught Heat Transfer, Strength of Materials III, Machine Design II, and Thermodynamics to course mates
 
 Professional and Industrial Experience
@@ -57,10 +57,11 @@ Professional and Industrial Experience
   * Operated CNC machines with 10–15 daily tool changes, inspected parts to ±0.02 mm using coordinate measurement, and updated 3+ SolidWorks drawings, improving shop floor documentation and traceability
 
 * **CAD & Simulation Analyst**, Etona Engineering Services, Remote — *Jul 2024 – Jan 2025*
-  * Conducted static and dynamic FEA on 5+ engineering structures (ANSYS Mechanical), identifying failure-critical zones; performed modal and harmonic analysis on 2+ rotating systems
+  * Developed a structural health monitoring system using computer-aided analysis (ANSYS) to check damage and static deflections in engineering structures
+  * Utilized ANSYS to carry out finite element analysis and dynamic analysis of Sprague pumps
 
 * **Mechanical Engineering Intern**, Defense Industries Corporation of Nigeria, Kaduna, Nigeria — *Jun 2022 – Nov 2022*
-  * Characterized 12+ metallic and ammunition samples using Spectro Maxx OES, Rockwell/Vickers hardness testing, and optical microscopy, contributing to a 15% reduction in test turnaround time
+  * Characterized 12+ metallic and ammunition samples using Spectro Maxx OES, Rockwell/Vickers hardness testing, and optical microscopy, contributing to a 5% reduction in test turnaround time
 
 * **Mechanical Engineering Intern**, Peugeot Automobile Nigeria (PAN), Kaduna, Nigeria — *Feb 2020 – Mar 2020*
   * Supported the assembly of a 19-seat bus engine and Peugeot 301 axles, and MIG-welded stretcher rails for ambulance vehicles, gaining hands-on experience in automotive assembly and fabrication
@@ -82,13 +83,17 @@ Publications
 Selected Engineering Projects
 ======
 See the [Portfolio](/portfolio/) page for full write-ups.
-* **TEKNOFEST Unmanned Surface Vehicle** — Design & Additive Manufacturing Lead, ADASTRA, Sakarya University — *Feb 2026 – Present*
-* **TEKNOFEST Roboligue** — Mechanical Design & Prototyping Team Member, ADASTRA, Sakarya University — *April 2026 – Present*
+* **TEKNOFEST Robolig Finalist** — Design & Additive Manufacturing Lead, ADASTRA, Sakarya University — *Apr 2026 – Sep 2026*
+  * Translated functional requirements into manufacturable CAD models and 3D-printed components for a robotic car and arm
+  * Supported integration and testing of the prototype for the national Teknofest competition submission
+* **TEKNOFEST Unmanned Surface Vehicle** — Prototyping & Manufacturing Lead, ADASTRA, Sakarya University — *Feb 2026 – Aug 2026*
+  * Led mechanical CAD design and FDM prototyping of 2 hull components and an electronics enclosure for a USV
+  * Co-wrote a successful proposal securing ₺50,000 (about $1,000) in Teknofest funding for prototype fabrication
 
 Technical Skills
 ======
 * **FEA / Simulation:** ANSYS Mechanical, LS-DYNA (Explicit Dynamics for Impact & Crashworthiness Simulation)
-* **CAD / Design:** SolidWorks (CSWA & CSWP certified), NX Siemens
+* **CAD / Design:** SolidWorks (CSWA & CSWP), nTop
 * **Additive Manufacturing:** FDM process parameters, TPMS/BCC/FCC lattice topology design, architected material optimization
 * **Programming:** MATLAB, Python
 * **Research Tools:** LaTeX, Zotero, MS Office Suite, technical report writing, systematic literature review
@@ -107,7 +112,7 @@ Selected Honors, Awards and Scholarships
 * EducationUSA Opportunity Funds Program — 2024 &middot; [Link](https://drive.google.com/file/d/1zBYOKkSr8wZ_0OXVG3vx1tp49BztsJup/view?usp=sharing)
 * Vice-Chancellor's List — 2023 &middot; [Link](https://drive.google.com/file/d/1XzChPkBqHCzW3hRzOU4eUaI6xclpjMnp/view?usp=sharing)
 * Best Graduating Student — Prof. Adisa Bello's Award for Best Graduating Student — 2023 &middot; [Link](https://drive.google.com/file/d/1AI4RqOUufULSW8F0ASHLzo5Z6521sdm8/view?usp=sharing)
-* Dean's List (2017–2022, 4 consecutive years) — 2018 &middot; [Link](https://drive.google.com/file/d/11P6nnSIRBDSKeFe2Ir55-q3n9xLrqwxd/view?usp=drive_link)
+* Dean's List — 2018 &middot; [Link](https://drive.google.com/file/d/11P6nnSIRBDSKeFe2Ir55-q3n9xLrqwxd/view?usp=drive_link)
 * Royal Academy of Engineering — Forging Africa's Future Mechanical Engineers (FAFME) Programme Finalist (Top team from 43 across Nigeria) — 2020 &middot; [Link](https://drive.google.com/file/d/12iShN-efHQu2zJYdkClLHv828eUx5wDV/view?usp=sharing)
 * Chevron JV Scholarship — 2019 &middot; [Link](https://drive.google.com/file/d/1u6Vfe80GQzNO9whdZSimDwtt4paBS2TM/view?usp=sharing)
 * Agbami Medical & Engineering Professional Scholarship — 2018 &middot; [Link](https://drive.google.com/file/d/1V53-51q8--aa5haXXsrkscxOuFEVSqZ4/view?usp=sharing)
@@ -127,7 +132,7 @@ Conferences, Seminars and Workshops
 
 Service and leadership
 ======
-* **Mentor**, Northern Elites Scholars Forum — *Jun 2021 – Present*
+* **Mentor & Scholar**, Northern Elites Scholars Forum — *Jun 2021 – Present*
 * **Founder & Technical Lead**, ATBU CAD Club — *Feb 2021 – Sep 2023* &middot; [Link](https://www.instagram.com/p/CLfDZTaDbv_/)
 * **President**, NIMechE ATBU Student Branch — *Nov 2019 – Feb 2021* &middot; [Link](https://www.instagram.com/p/B5e46LRjIGf/)
 
