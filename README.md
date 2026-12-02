@@ -9,9 +9,12 @@ Live site: https://abdullahiusmanidris.github.io
 ## Contents
 
 - `_pages/about.md` — homepage / bio / research interests
-- `_pages/cv.md` — full CV (education, experience, publications, awards, skills)
-- `_publications/` — journal articles and manuscripts
-- `_portfolio/` — selected engineering and research projects
+- `_pages/cv.md` — full CV (education, experience, publications, awards, skills), with credential and award links
+- `_pages/publications.html` — publications list, plus the "Papers in Preparation" section and figure
+- `_publications/` — journal articles and manuscripts (published, under review, submitted)
+- `_portfolio/` — selected engineering and research projects, including the AM research lab entry
+- `images/` — site images (`images/lab/` holds lab photos, `images/papers-in-preparation.webp` is the work-in-progress figure)
+- `files/` — downloadable files, such as the CV PDF
 - `_teaching/` — teaching and tutoring experience
 - `_posts/` — blog updates on research and the PhD application process
 - `_data/navigation.yml` — top navigation menu
@@ -27,10 +30,13 @@ Jekyll auto-rebuilds on changes to Markdown/HTML content; changes to `_config.ym
 
 ## Updating content
 
-- Add a new publication: create a Markdown file in `_publications/` following the front matter of an existing entry.
-- Add a new project: create a Markdown file in `_portfolio/`.
+- Add a new publication: create a Markdown file in `_publications/` following the front matter of an existing entry. Use `category: manuscripts` for journal articles (published or under review) and `category: otherworks` for other publications. Set `venue` and `citation`, and add a `paperurl` or a DOI link in the citation once the paper is published. The `date` field only controls sort order and the year shown.
+- When a paper changes status (for example from under review to published), edit its existing file and keep the `permalink` unchanged so links do not break.
+- Add a new project: create a Markdown file in `_portfolio/` with an `order` field (portfolio items are sorted by `order`, not date).
 - Add a new blog post: create a file in `_posts/` named `YYYY-MM-DD-title.md`.
-- Update the CV: edit `_pages/cv.md` directly.
+- Update the CV: edit `_pages/cv.md` directly. The Publications section is generated from `_publications/`, so it updates automatically.
+- Update the downloadable CV: replace `files/Abdullahi_Idris_Usman_CV.pdf`.
+- Update the "Papers in Preparation" figure: replace `images/papers-in-preparation.webp` and adjust the caption in `_pages/publications.html`.
 
 ## License
 
